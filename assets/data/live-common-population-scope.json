@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "paired_rows": 409,
+    "eligible_rows": 333,
+    "excluded": {
+      "merged_network_boundary": 7,
+      "missing_local_boundary": 3,
+      "unresolved_interval": 66
+    },
+    "maximum_sum_difference_ms": 2.6000000000081513e-05,
+    "rule": "Complete local boundaries, one exact writer/sample match, resolved age and NIC interval, no merged network segment. All included layers share the same delivery population."
+  },
+  "busy": {
+    "paired_rows": 401,
+    "eligible_rows": 397,
+    "excluded": {
+      "merged_network_boundary": 2,
+      "missing_local_boundary": 2
+    },
+    "maximum_sum_difference_ms": 2.4999999990171773e-06,
+    "rule": "Complete local boundaries, one exact writer/sample match, resolved age and NIC interval, no merged network segment. All included layers share the same delivery population."
+  }
+}

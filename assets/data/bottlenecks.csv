@@ -1,0 +1,5 @@
+condition,layer,mean_delay_ms,share_pct,lower_pct,upper_pct,runs,run_ids
+Bandwidth limit,Network segment,3.868154,92.78,91.408,94.152,3,rc5-J-M03-cross-cap-r1t1;rc5-J-M03-cross-cap-r2t1;rc5-J-M03-cross-cap-r3t1
+Packet loss,Receive stage,47.375193,86.868,86.868,86.868,3,rc5-J-M03-cross-loss-r1t1;rc5-J-M03-cross-loss-r2t1;rc5-J-M03-cross-loss-r3t1
+CPU load,Receiver kernel,1.810672,76.554,76.554,76.554,3,rc5-J-M03-cross-cpu-r1t1;rc5-J-M03-cross-cpu-r2t1;rc5-J-M03-cross-cpu-r3t1
+Busy callback,Receive stage,2.545865,82.263,82.263,82.263,3,rc5-J-M03-cross-busy-r1t1;rc5-J-M03-cross-busy-r2t1;rc5-J-M03-cross-busy-r3t1

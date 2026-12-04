@@ -1,0 +1,38 @@
+.busy-comparison { margin: 1.5rem 0 2rem; }
+.busy-charts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
+}
+.busy-stat { padding-top: .8rem; border-top: 1px solid var(--line); }
+.busy-stat h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; }
+.busy-stat h3 small { margin-inline-start: auto; font-weight: 400; }
+.busy-stat h3 small, .busy-metric p, .busy-value small, .busy-note { color: var(--muted); }
+.busy-tail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.2rem; }
+.busy-metric { margin-top: .85rem; }
+.busy-metric h4, .busy-metric p { margin: 0; }
+.busy-metric p, .busy-note { font-size: .875rem; }
+.busy-pair { display: grid; gap: .3rem; margin: .45rem 0; padding: 0; list-style: none; }
+.busy-row {
+  display: grid;
+  grid-template-columns: 7rem minmax(1rem, 1fr) 5.9rem;
+  align-items: center;
+  gap: .5rem;
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+.busy-track { display: block; height: .5rem; background: var(--soft); }
+.busy-track > span { display: block; min-width: 1px; height: 100%; background: #567585; }
+.busy-busy .busy-track > span { background: var(--accent); }
+.busy-value { display: grid; justify-items: end; line-height: 1.25; white-space: nowrap; }
+.busy-comparison figcaption { margin-top: 1rem; }
+@media (max-width: 990px) {
+  .busy-charts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 650px) {
+  .busy-tail { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .busy-track { print-color-adjust: exact; }
+  .busy-stat { break-inside: avoid; }
+}

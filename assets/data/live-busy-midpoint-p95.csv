@@ -1,0 +1,5 @@
+metric,condition,n,p95_ms
+end_to_end,baseline,348,32.1737
+end_to_end,busy,401,98.8293
+nic_network,baseline,336,31.2093
+nic_network,busy,399,13.3993

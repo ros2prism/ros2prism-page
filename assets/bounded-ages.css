@@ -1,0 +1,65 @@
+.bounded-comparison {
+  --label-width: 9rem;
+  --row-gap: 1rem;
+  margin: 1.5rem 0;
+  padding: clamp(.7rem, 2vw, 1.4rem);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-variant-numeric: tabular-nums;
+}
+.bounded-axis, .bounded-row {
+  display: grid;
+  grid-template-columns: var(--label-width) minmax(0, 1fr);
+  gap: var(--row-gap);
+}
+.bounded-axis { padding: 0 .4rem; }
+.bounded-ticks {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: 1fr repeat(3, 2fr) 1fr;
+  align-items: end;
+  color: var(--muted);
+  font-size: .8rem;
+  line-height: 1.2;
+  text-align: center;
+}
+.bounded-ticks span:first-child { text-align: left; }
+.bounded-ticks span:nth-child(3) { color: var(--ink); font-weight: 650; }
+.bounded-ticks span:last-child { text-align: right; }
+.bounded-rows, .bounded-counts { list-style: none; padding: 0; }
+.bounded-rows { margin: .45rem 0; }
+.bounded-row { align-items: center; padding: .55rem .4rem; border-top: 1px solid var(--line); }
+.bounded-label small { display: block; margin-top: .2rem; color: var(--muted); }
+.bounded-label strong, .bounded-counts strong { color: var(--status); }
+.bounded-satisfied { --status: #326448; }
+.bounded-violated { --status: #a3372b; }
+.bounded-undetermined { --status: #85630f; }
+.bounded-measurement strong { display: block; font-size: .9rem; }
+.bounded-track { position: relative; height: 1rem; margin-top: .25rem; background: var(--soft); }
+.bounded-track::after {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--budget);
+  border-left: 2px solid var(--ink);
+  content: "";
+}
+.bounded-range {
+  position: absolute;
+  inset: 25% calc(100% - var(--upper)) 25% var(--lower);
+  min-width: 2px;
+  background: var(--status);
+}
+.bounded-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem 1.25rem; margin: .65rem 0 1rem; }
+.bounded-counts > li { margin: 0; padding-top: .5rem; border-top: 1px solid var(--line); }
+.bounded-counts p { margin: .15rem 0 0; }
+@media (max-width: 600px) {
+  .bounded-comparison { --label-width: 6.2rem; --row-gap: .35rem; }
+  .bounded-ticks, .bounded-label strong { font-size: .75rem; }
+}
+@media (max-width: 560px) {
+  .bounded-counts { grid-template-columns: 1fr; }
+}
+@media print {
+  .bounded-track, .bounded-range { print-color-adjust: exact; }
+}

@@ -1,0 +1,88 @@
+{
+  "measured_on": "2026-12-02",
+  "date_timezone": "Asia/Seoul",
+  "record_written_utc": "2026-12-01 17:52:29 UTC",
+  "platform": "Two Linux x86_64 laptops; ROS 2 Humble; Fast DDS 2.6.12; UDP over Wi-Fi",
+  "cli_version": "0.3.4",
+  "publisher_period_ms": 50,
+  "publisher_configured_hz": 20,
+  "blocking_timer_period_ms": 250,
+  "blocking_timer_busy_ms": 120,
+  "application_topic": "/control",
+  "application_qos_deadline_ms": 100,
+  "analysis_budget_ms": 30,
+  "analysis_window_seconds": 20,
+  "trace_seconds_per_host": 20,
+  "trials_per_condition": 1,
+  "live_exchange_enabled": true,
+  "host_sync_evidence_enabled": false,
+  "capture_flags": [
+    "--rcl-publish",
+    "--callback-end",
+    "--executor-rule"
+  ],
+  "gui": "Temporary source build on the receiving laptop in its own Xvfb; separate 10 second capture of the same busy workload",
+  "gui_frame_values": {
+    "mean_age_ms": 43.21,
+    "mean_age_lower_ms": 40.27,
+    "mean_age_upper_ms": 46.15,
+    "network_mean_ms": 18.72,
+    "middleware_receive_mean_ms": 23.39,
+    "samples": 205,
+    "lost_events": 0
+  },
+  "gui_video": {
+    "first_frame": 0,
+    "frames": 40,
+    "capture_frames_per_second": 2,
+    "playback_frames_per_second": 2,
+    "crop": [
+      0,
+      0,
+      1440,
+      900
+    ]
+  },
+  "limits": [
+    "One exploratory run per condition, not a performance guarantee.",
+    "Layer percentiles have different eligible populations; do not add them.",
+    "Baseline no-wake branch has only 3 deliveries; busy branch has 160.",
+    "30 ms is an explicit offline age-analysis budget, distinct from the application deadline.",
+    "Clock evidence includes observed traffic and explicit live exchange. Management traffic was present.",
+    "GUI and CLI captures are separate time windows.",
+    "Missing publication and unlinked callbacks remain separate from the three timed verdicts."
+  ],
+  "decisions": {
+    "baseline": {
+      "callbacks": 416,
+      "outcomes": {
+        "satisfied": 368,
+        "violated": 15,
+        "undetermined": 26,
+        "unlinked": 7
+      }
+    },
+    "busy": {
+      "callbacks": 406,
+      "outcomes": {
+        "satisfied": 241,
+        "violated": 160,
+        "unlinked": 5
+      }
+    }
+  },
+  "cleanup": {
+    "publisher": {
+      "owned_processes_remaining": [],
+      "qdiscs_unchanged": true,
+      "new_bpf_program_ids": [],
+      "stage_removed": true
+    },
+    "subscriber": {
+      "owned_processes_remaining": [],
+      "qdiscs_unchanged": true,
+      "new_bpf_program_ids": [],
+      "stage_removed": true
+    }
+  }
+}

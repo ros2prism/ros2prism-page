@@ -1,0 +1,20 @@
+{
+  "condition": "busy",
+  "sample": 7,
+  "wake": "NO_WAKE",
+  "age_lower_ms": 100.170721,
+  "age_upper_ms": 101.034852,
+  "network_lower_ms": 8.088354,
+  "network_upper_ms": 8.952475,
+  "Publish": 0.083727,
+  "Send queue": 0.0,
+  "Sender kernel": 0.025341,
+  "Network segment": 8.520414500000001,
+  "Receiver kernel": 0.170859,
+  "Receive stage": 91.65893,
+  "Executor wait": 0.074398,
+  "Take and dispatch": 0.069117,
+  "budget_ms": 30,
+  "outcome": "violated",
+  "selection": "First complete, resolved NIC crossing with a no-wake delivery that is late, in the busy paired CSV order."
+}

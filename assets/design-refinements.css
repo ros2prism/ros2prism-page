@@ -1,0 +1,20 @@
+/* Refinements after the first rendered review. */
+.trace-axis{position:relative!important;display:block!important;height:12px}.trace-axis span{position:absolute;top:0}.trace-axis span:first-child{left:0}.trace-axis span:nth-child(2){left:49.0196%;transform:translateX(-50%)}.trace-axis span:last-child{left:98.0392%;transform:translateX(-100%)}
+.trace-line i{margin-left:var(--start,0%)}.trace-axis{display:flex;justify-content:space-between;margin-top:8px;color:var(--muted);font:10px var(--mono)}.trace-placement{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0 0!important}
+.clock-rail{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:30px 0 0;padding:20px 0;font-size:13px;line-height:1.5}
+.clock-rail>div{padding:0 22px;border-left:1px solid var(--line)}.clock-rail>div:first-child{padding-left:0;border-left:0}.clock-rail strong,.clock-rail span{display:block}.clock-rail span{font-size:12px;color:var(--muted);margin-top:5px}.clock-rail .clock-crossing{border-left:2px solid var(--accent)}.clock-crossing strong{color:var(--accent)}
+.observation-workbench{margin-top:0;border-top:0}.install-side hr{margin:24px 0}.legacy-grid strong{display:block;margin-bottom:4px}.gui-main img{width:100%;border:1px solid var(--line)}.metric-grid small{font-size:13px}.metric-grid p{margin-top:9px}.verdict-diagram img{width:100%}.cli-grid article{border-top:1px solid var(--line);padding-top:15px}
+@media screen and (max-width:1100px) and (min-width:601px){.scenario-narrow{grid-template-columns:1fr 1fr;gap:28px}.scenario-narrow img:last-child{grid-column:1/-1;width:calc(50% - 14px);justify-self:center}.install-side{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}}
+@media screen and (max-width:600px){.clock-rail{grid-template-columns:1fr;padding:0}.clock-rail>div,.clock-rail>div:first-child{padding:14px 16px;border-left:1px solid var(--line);margin-left:4px}.clock-rail .clock-crossing{border-left:2px solid var(--accent);background:#f3eee6}.clock-rail>div+div{border-top:1px solid var(--line)}.install-side{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}.metric-grid article p{margin-top:7px}}
+@page{size:A4;margin:14mm 12mm}
+@media print{.section-heading{break-after:avoid}#citation{break-inside:avoid}.product-stage{break-inside:avoid}.trace-placement{font-size:7pt}.product-screen figcaption{font-size:8pt}.product-intro h1{font-size:21pt}.terminal{max-width:360pt}.point-inspector{break-inside:avoid}}
+
+/* Final review: text contrast, identifiable links and mobile navigation. */
+:root{--accent:#a84220}
+p a,figcaption a,dd a,.product-links a{text-decoration:underline;text-underline-offset:3px}
+.trace-axis span:last-child{white-space:nowrap}
+@media screen and (max-width:600px){.nav-inner{flex-wrap:wrap;gap:14px;padding-top:14px;padding-bottom:14px}.nav-inner nav{display:flex;width:100%;order:3;flex-wrap:wrap;gap:10px 20px}.nav-inner nav a{font-size:12px}}
+
+@media screen and (max-width:600px){.nav-inner{height:auto;min-height:64px}.nav{height:auto}html{scroll-padding-top:112px}}
+
+@media screen and (max-width:600px){.nav .nav-inner nav a:nth-child(-n+2){display:block}}
