@@ -23,3 +23,16 @@ p a,figcaption a,dd a,.product-links a{text-decoration:underline;text-underline-
   margin: 0 0 0.35rem;
   font-size: 0.875rem;
 }
+
+.layer-total-track.layer-total-track-unavailable {
+  background: repeating-linear-gradient(135deg, transparent 0 4px, currentColor 4px 5px);
+  opacity: 0.45;
+}
+
+.layer-total-track > .layer-total-unattributed {
+  background: #8d918e;
+}
+
+.layer-color-8 {
+  --layer-color: #75658f;
+}
