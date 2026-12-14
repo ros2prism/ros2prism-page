@@ -18,3 +18,8 @@ p a,figcaption a,dd a,.product-links a{text-decoration:underline;text-underline-
 @media screen and (max-width:600px){.nav-inner{height:auto;min-height:64px}.nav{height:auto}html{scroll-padding-top:112px}}
 
 @media screen and (max-width:600px){.nav .nav-inner nav a:nth-child(-n+2){display:block}}
+
+.metric-grid .metric-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.875rem;
+}

@@ -76,7 +76,7 @@ At that redesign stage, the opening GUI screenshot and sample 7 came from differ
 The final QA read the original source files, verified their recorded hashes, and independently recomputed the displayed current-cohort counts and timing values. Numerical data and original product media are unchanged. Copy, semantics and responsive presentation corrections are documented in README.md and DESIGN.md. The separate QA workspace retains individual source comparisons and browser/OCR results.
 
 ## Interactive layer measurements
-The archived comparison uses group M03 in assets/data/scenario-layers.csv. The Wi-Fi comparison uses assets/data/live-scenario-layers.csv. The scenario heading uses `delivery_mean_ms` and `n_runs`.
+Wired scenarios use the M03 wired baseline (tag `base`) in assets/data/scenario-layers.csv. The Wi-Fi scenario uses the Wi-Fi baseline in assets/data/live-scenario-layers.csv. The scenario heading uses `delivery_mean_ms` and `n_runs`.
 
 Regenerate the HTML comparison after editing either scenario CSV with `python3 project_page/assets/build_layer_explorer.py` from the repository root. Path applicability requires additional path evidence.
 
@@ -111,3 +111,9 @@ Regenerate the opening sample walkthrough with `python3 project_page/assets/buil
 The project introduction and the eight layer names follow Sections 3–4 and Figure 4 of *Debugging Delivery Delay in ROS 2 Publish-Subscribe Middleware across Unsynchronized Hosts*. In the accompanying experiments, “Receive stage” corresponds to middleware receive and “Take and dispatch” to subscribe. The downloadable measurements retain their original field names. The GUI screenshots and 20-second Wi-Fi clip are cropped from the original recordings to show the Trace panel. Their measurements and playback timing are unchanged.
 
 The six-second dashboard recording shows the renamed GUI build starting without a collector. It contains no delivery measurements.
+
+## Middleware 2027 submission
+
+The paper title, review status, and evaluation summary follow the supplied final manuscript, *Debugging Delivery Delay in ROS 2 Publish-Subscribe Middleware across Unsynchronized Hosts* (title page and Sections 5–6). Existing site charts use the earlier datasets documented above. The source download is the supplied review archive `ros2prism-source.zip`.
+
+The manuscript results section transcribes the reference delays, intervals, and coverage from Table 2. The rate and payload range comes from the abstract and Section 5. The outage recovery median, maximum bound, and run count come from Section 5 and Figure 6(a). The ten cases (a–j) summarize Table 6 and Figure 7(g). The 75% executor-wait share comes from the manuscript abstract. The site’s older Wi-Fi reproduction uses its own captures and population.
